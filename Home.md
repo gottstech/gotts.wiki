@@ -5,3 +5,4 @@ Welcome to the gotts wiki!
     - [Gotts Introduction](https://github.com/gottstech/gotts/blob/master/docs/intro.md)
 - User Documentation
     - [[Node REST API Guide|Node-Rest-API-Guide]]
+- [[Gotts Timeline|Gotts-Timeline]]
