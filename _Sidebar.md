@@ -5,3 +5,5 @@
 - User Documentation
     - [[Node REST API Guide|Node-Rest-API-Guide]]
 - [[Gotts Timeline|Gotts-Timeline]]
+- Gotts Research
+  - [[Gotts Stable Coins|Gotts-Stable-Coins]]
