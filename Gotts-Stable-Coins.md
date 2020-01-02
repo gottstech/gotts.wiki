@@ -12,7 +12,7 @@ I'm happy to see that there's another project sharing the same core idea of Stab
 ## 2. Comparing between Haven Protocol and Gotts Stable Coins
 
 ### Same or Similar Parts
-| Hoven Protocol | Gotts Stable Coins |
+| Haven Protocol | Gotts Stable Coins |
 |:-------------|:-------------|
 | mint and burn   | transaction as immediate conversion / issuance  |
 | 1 xUSD will always be redeemable for $1 worth of XHV | for any stablecoin assets on Gotts chain, at any time, any amount of them can be converted to proper amount of Gotts coins which have the equal face value of those stablecoins |
@@ -23,7 +23,7 @@ I'm happy to see that there's another project sharing the same core idea of Stab
 
 ### Different Parts
 
-| Hoven Protocol | Gotts Stable Coins |
+| Haven Protocol | Gotts Stable Coins |
 |:-------------|:-------------|
 | Haven is built on top of Monero  | Gotts forked Grin but diverging into completely different direction on the Mimblewimble low level |
 | Haven inherits all of Monero's privacy features, including ring signatures and Bulletproofs | Gotts use modified Mimblewimble, with public value and removed Bulletproofs for great scalability |
