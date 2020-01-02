@@ -1,5 +1,9 @@
 Recent Major Changes:
 * (31 Dec. 2019) Creation
+
+![Warning1](https://place-hold.it/850x30/f03c15/ffffff?text=Please%20use%20feedback%20and%20discussion%20zone%20for%20free%20discussions%20on%20this%20doc&bold)
+
+[feedback & discussion zone](https://github.com/gottstech/gotts/issues/47)
 ## Abstract
 This page mainly include 2 parts:
 - [A comparing between Haven Protocol and Gotts Stable Coins](#comparing-between-haven-protocol-and-gotts-stable-coins)
