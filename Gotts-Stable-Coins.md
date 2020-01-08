@@ -7,9 +7,9 @@ Recent Major Changes:
 [feedback & discussion zone](https://github.com/gottstech/gotts/issues/47)
 ## Abstract
 This page mainly include 3 parts:
-- [A comparing between Haven Protocol and Gotts Stable Coins](#comparing-between-haven-protocol-and-gotts-stable-coins)
+- [A comparing between Haven Protocol and Gotts Stable Coins](#2-comparing-between-haven-protocol-and-gotts-stable-coins)
 - [An introduction of a Blockchain Decentralised Foreign Exchange Market](#blockchain-decentralised-foreign-exchange-market)
-- [Currency Pairs vs Trading Pairs](#currency-pairs-vs-trading-pairs)
+- [Currency Pairs vs Trading Pairs](#4-currency-pairs-vs-trading-pairs)
 
 ## 1. History
 The [concept](https://github.com/gottstech/gotts/blob/master/docs/intro.md#gotts-stablecoins) of Gotts stable coins was started in early 2019 and was published at 12th Sep. 2019 until I [announced](https://www.grin-forum.org/t/a-new-journey-with-mimblewimble/6058) Gotts project. The core idea of Gotts stable coins is the `Transaction as the immediate conversion / issuance`. When I figured out this idea, I was quite excited and wished Gotts will be the **first** practical non-collateralized stable coins.
