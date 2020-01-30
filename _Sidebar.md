@@ -8,3 +8,4 @@
 - Gotts Research
   - [[Gotts Stable Coins|Gotts-Stable-Coins]]
   - [[ComSig Signature|ComSig-Signature]]
+  - [[Stealth Address|Stealth-Address]]
