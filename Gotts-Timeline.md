@@ -10,4 +10,5 @@ after two weeks deep research, I would propose a major refactoring on the curren
 </details>
 
 * 20th Jan. 2020, _ComSig_ signature scheme has been published [[here|ComSig-Signature]], which will be used as a base of the new non-interactive transaction solution for Gotts. 
+* 16th Feb. 2020, [New Design](https://github.com/gottstech/gotts/blob/master/docs/nit.md) of Gotts Non-Interactive Transaction.
 * (To Be Updated)
