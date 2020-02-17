@@ -44,9 +44,9 @@ Obviously, it's easy to give the rogue-key attack on above interactive transacti
 
 According to the [interactive transaction scheme|Warm-up-and-Review-MimblewimbleGotts-Interactive-Transaction-Old-Design], the public excess should be the aggregated public key from both the sender and the receiver, i.e. _excess = (r<sub>c</sub>-r<sub>i</sub>)&ast;G + r<sub>r</sub>&ast;G_, and the signature should also be the aggregated signagture (or called 2-of-2 signature).
 
-But for an attacker, he/she can construct the excess with a _r<sub>c</sub> = r<sub>i</sub>_, so that:
+But for an attacker, he/she can construct the excess with a _r<sub>c</sub>&ast;G = r<sub>i</sub>&ast;G_, so that:
 
-__excess = (r<sub>i</sub>-r<sub>i</sub>)&ast;G + r<sub>r</sub>&ast;G = r<sub>r</sub>&ast;G_
+_excess = (r<sub>c</sub>-r<sub>i</sub>)&ast;G + r<sub>r</sub>&ast;G = r<sub>r</sub>&ast;G_
 
 therefore, the attacker can construct the signature just by him/her self.
 
