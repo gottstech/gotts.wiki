@@ -10,3 +10,4 @@
   - [[ComSig Signature|ComSig-Signature]]
   - [[Stealth Address|Stealth-Address]]
   - [Non-Interactive Transaction](https://github.com/gottstech/gotts/blob/master/docs/nit.md)
+  - [[Removing Interactive Transaction|Removing-Interactive-Transaction]]
