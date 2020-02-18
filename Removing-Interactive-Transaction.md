@@ -42,7 +42,7 @@ struct TxKernel {
 
 Obviously, it's easy to give the rogue-key attack on above interactive transaction scheme, as described below.
 
-According to the [interactive transaction scheme|Warm-up-and-Review-MimblewimbleGotts-Interactive-Transaction-Old-Design], the public excess should be the aggregated public key from both the sender and the receiver, i.e. _excess = (r<sub>c</sub>-r<sub>i</sub>)&ast;G + r<sub>r</sub>&ast;G_, and the signature should also be the aggregated signagture (or called 2-of-2 signature).
+According to the [interactive transaction scheme](#warm-up-and-review-mimblewimblegotts-interactive-transaction-old-design), the public excess should be the aggregated public key from both the sender and the receiver, i.e. _excess = (r<sub>c</sub>-r<sub>i</sub>)&ast;G + r<sub>r</sub>&ast;G_, and the signature should also be the aggregated signagture (or called 2-of-2 signature).
 
 But for an attacker, he/she can construct the excess with a _r<sub>c</sub>&ast;G = r<sub>i</sub>&ast;G_, so that:
 
