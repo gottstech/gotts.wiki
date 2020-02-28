@@ -52,39 +52,9 @@ therefore, the attacker can construct the signature just by him/her self.
 
 ## Fix for Rogue-Key Attack
 
-One of the possible fix solutions for above rogue-key attack is to use [Mimblewimble Style Locker](https://github.com/gottstech/gotts/blob/master/docs/nit.md#mimblewimble-style-locker), meaning to use the [ComSig Signature Scheme](https://github.com/gottstech/gotts/wiki/ComSig-Signature) to prove the ownership of the transaction input, instead of proving the knowledge of all private keys in the transaction.
+One of the possible fix solutions for above rogue-key attack is to add ZK proof for each output, meaning to use the [ComSig Signature Scheme](https://github.com/gottstech/gotts/wiki/ComSig-Signature) on output commitment, instead of leaving output unproved.
 
-Then, we should realize that the transaction size of this fixed Interactive Transaction scheme is very near to the [Non-Interactive Transaction scheme](https://github.com/gottstech/gotts/blob/master/docs/nit.md#non-interactive-transaction-design-for-mimblewimble). The only difference on the output data between them is the `R: PublicKey` and the `w`, meaning 32-bytes vs 8-bytes.
-
-PS:
-1. Output data structure of new Non-Interactive Transaction scheme:
-```Rust
-struct Output {
-	features: OutputFeatures,
-	commit: Commitment,
-	v: u64,
-	R: PublicKey,
-	i: u32,
-}
-```
-
-2. Output data structure of the fixed Interactive Transaction scheme:
-
-```Rust
-struct Output {
-	features: OutputFeatures,
-	commit: Commitment,
-	v: u64,
-	spath: SecuredPath,
-}
-
-struct PathMessage {
-	/// The random 'w' of Pedersen commitment `r*G + w*H`.
-	w: i64,
-	/// The last path index of the key identifier
-	pub key_id_last_path: u32,
-}
-```
+Then, we should realize that the transaction size of this fixed Interactive Transaction scheme is very near to the [Non-Interactive Transaction scheme](https://github.com/gottstech/gotts/blob/master/docs/nit.md#non-interactive-transaction-design-for-mimblewimble), since 2 _ComSig_ signatures need `96*2=192` bytes additional data. The total size of the fixed interactive transaction scheme with 1 input 2 outputs will be `244+192=436` bytes.
 
 ## Removing Interactive Transaction
 
