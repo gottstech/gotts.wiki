@@ -10,5 +10,5 @@ Welcome to the gotts wiki!
   - [[Gotts Stable Coins|Gotts-Stable-Coins]]
   - [[ComSig Signature|ComSig-Signature]]
   - [[Stealth Address|Stealth-Address]]
-  - [[Mimblewimble Non-Interactive Transaction|Non-Interactive-Transaction]]
+  - [[Mimblewimble Non-Interactive Transaction|Mimblewimble-Non-Interactive-Transaction]]
   - [[Removing Interactive Transaction|Removing-Interactive-Transaction]]
