@@ -11,5 +11,5 @@ after two weeks deep research, I would propose a major refactoring on the curren
 
 * 20th Jan. 2020, _ComSig_ signature scheme has been published [[here|ComSig-Signature]], which will be used as a base of the new non-interactive transaction solution for Gotts. 
 * 16th Feb. 2020, [New Design](https://github.com/gottstech/gotts/blob/master/docs/nit.md) of Gotts Non-Interactive Transaction.
-* 3th Sep. 2020, [Mimblewimble Non-Interactive Transaction Scheme](https://github.com/gottstech/gotts/wiki/Mimblewimble-Non-Interactive-Transaction) paper released.
+* 3th Sep. 2020, Mimblewimble Non-Interactive Transaction Scheme paper published [here](https://github.com/gottstech/gotts/wiki/Mimblewimble-Non-Interactive-Transaction).
 * (To Be Updated)
